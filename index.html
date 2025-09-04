@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <section class="back">
+        <header class="header fixed-top">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid">
+                    <span class="logo">HOSPITAL</span>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <i class="fas fa-bars" style="color:white; font-size:1.5rem;"></i>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                        <ul class="navbar-nav text-center">
+                            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#services">Service</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#doctors">Doctor</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">We care for your health with passion...</h1>
+                <p class="hero-desc">
+                    Providing trusted medical care with a specialized team and the latest technology
+                </p>
+                <div>
+                    <a href="#about"><button class="btn btn-custome">Contact</button></a>
+                    <a href="#login"><button class="btn btn-custome">Log in</button></a>
+                </div>
+            </div>
+        </section>
+    </section>
+    <section class="services" id="services">
+        <h2>OUR SERVICES</h2>
+        <div class="services-card">
+            <div class="card ser-card1">
+                <img src="./lab.jpg" width="200px" height="150px" class="card ser-img1 ms-5 mt-3" alt="...">
+                <div class="card-body flex-column justify-content-evenly align-items-center">
+                    <h4 class="card-title">Medical</h4>
+                    <p class="card-text">We provide medical tests to help diagnose diseases, monitor health, and ensure
+                        effective treatment
+                    </p>
+                </div>
+            </div>
+            <div class="card ser-card2">
+                <img src="./phar.jpg" width="200px" height="140px" class="card ser-img2 ms-5 mt-3" alt="...">
+                <div class="card-body flex-column justify-content-evenly align-items-center">
+                    <h4 class="card-title">Pharmacy</h4>
+                    <p class="card-text">Medicines and healthcare products with 24/7 service and home delivery
+                    </p>
+                </div>
+            </div>
+            <div class="card ser-card3">
+                <img src="./radi.jpg" width="200px" height="140px" class="card ser-img3 ms-5 mt-3" alt="...">
+                <div class="card-body flex-column justify-content-evenly align-items-center">
+                    <h4 class="card-title">Radiology</h4>
+                    <p class="card-text">Advanced imaging services for accurate diagnosis
+                    </p>
+                </div>
+            </div>
+            <div class="card ser-card4">
+                <img src="./emer.jpg" width="200px" height="140px" class="card ser-img4 ms-5 mt-3" alt="...">
+                <div class="card-body flex-column justify-content-evenly align-items-center">
+                    <h4 class="card-title">Emergency</h4>
+                    <p class="card-text">24/7 urgent care and fast response for all critical cases
+                    </p>
+                </div>
+            </div>
+        </div>
+        <button class="services-btn"><i class="fa-solid fa-truck-medical"></i> VIEW MORE</button>
+    </section>
+    <section class="doctors" id="doctors">
+        <h3 class="h3doctor">OUR DOCTORS</h3>
+        <div class="cardsdoctor">
+            <div class="carddoctor">
+                <img src="./dr1.jpg" class="imgdoctor" alt="Doctor Ali">
+                <h5 class="h5doctor">Doctor : Ali</h5>
+                <h6 class="h6doctor">Cardiologist <i class="fa-solid fa-heart"></i></h6>
+                <p class="pdoctor">Treats heart diseases<br> and improve patients<br> heart health</p>
+            </div>
+
+            <div class="carddoctor">
+                <img src="./dr2.jpg" class="imgdoctor" alt="Doctor Sara">
+                <h5 class="h5doctor">Doctor : Sara</h5>
+                <h6 class="h6doctor">Dentist <i class="fa-solid fa-tooth"></i></h6>
+                <p class="pdoctor">Treats teeth, gums<br> and maintains good<br> oral hygiene</p>
+            </div>
+
+            <div class="carddoctor">
+                <img src="./dr3.jpg" class="imgdoctor" alt="Doctor Omar">
+                <h5 class="h5doctor">Doctor : Omar</h5>
+                <h6 class="h6doctor">Neurologist <i class="fa-solid fa-brain"></i></h6>
+                <p class="pdoctor">Specializes in brain,<br> spinal cord,<br> nervous system</p>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <div class="about">
+            <h2>About us</h2>
+            <p id="para"> Our hospital is dedicated to providing high-quality medical care with compassion and Lorem
+                ipsum dolor sit amet. professionalism. We offer a wide range of healthcare services, including emergency
+                care, specialized treatments, surgery, and preventive health programs. </p>
+            <button id="toggleBtn">view more</button>
+        </div>
+        <div class="line"></div>
+        <div class="contact">
+            <h2>Contact</h2>
+            <img src="./contact.jpg">
+            <ul>
+                <li> <a href=""><i class="fa-brands fa-facebook"></i> Visit our Facebook</a></li>
+                <li> <a href=""><i class="fa-brands fa-square-whatsapp"></i> Contact us on Whatsapp</a></li>
+                <li> <a href=""><i class="fa-brands fa-google-plus"></i> Contact us with Gmail</a></li>
+                <li> <a href=""><i class="fa-solid fa-location-dot"></i> Alexandria , Egypt</a></li>
+            </ul>
+
+        </div>
+    </section>
+    <section class="login-section d-flex flex-column justify-content-center text-center log" id="login">
+        <div class="container">
+            <h2 class="mb-2">Log in</h2>
+            <p class="mb-4">welcome to our hospital</p>
+            <div class="row align-items-center justify-content-center">
+
+                <div class="col-lg-6 col-md-12 mb-4 text-center">
+                    <img src="./login.jpg" alt="hospital image" class="img-fluid">
+                </div>
+
+                <div class="col-lg-6 col-md-12">
+                    <form>
+                        <div class="input-group mb-3">
+                            <input type="text" class="form-control" placeholder="enter your name">
+                            <span class="input-group-text"><i class="fa-solid fa-user"></i></span>
+                        </div>
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control" placeholder="enter your email">
+                            <span class="input-group-text"><i class="fa-solid fa-envelope"></i></span>
+                        </div>
+                        <div class="input-group mb-3">
+                            <input type="text" class="form-control" placeholder="enter your number">
+                            <span class="input-group-text"><i class="fa-solid fa-phone"></i></span>
+                        </div>
+                        <div class="input-group mb-3">
+                            <input type="password" class="form-control" placeholder="enter your password">
+                            <span class="input-group-text"><i class="fa-solid fa-lock"></i></span>
+                        </div>
+                        <button type="submit" class="btn-custom">sign up</button>
+                        <a href="#" class="signin-link">have an account ? <span>sign in</span></a>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <footer>
+        <h3>
+            &copy; All rights reserved 2025
+        </h3>
+        <p> Developed by ENGs/ Basmalah, Rawan, Shahd, Safa</p>
+    </footer>
+    <script src="./app.js"></script>
+
+</body>
+
+</html>
